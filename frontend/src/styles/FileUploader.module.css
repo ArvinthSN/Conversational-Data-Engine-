@@ -1,0 +1,36 @@
+.uploader {
+    border: 2px dashed #bdc3c7;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    background: #f8f9fa;
+}
+
+.uploader:hover {
+    border-color: #3498db;
+    background: #ecf0f1;
+}
+
+.uploader.dragging {
+    border-color: #2ecc71;
+    background: #e8f8f5;
+}
+
+.uploadIcon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.uploadText {
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.uploadHint {
+    font-size: 13px;
+    color: #7f8c8d;
+}

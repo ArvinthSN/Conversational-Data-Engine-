@@ -1,0 +1,55 @@
+.console {
+    background: #1e1e1e;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.consoleHeader {
+    background: #2d2d30;
+    padding: 10px 15px;
+    color: #d4d4d4;
+    font-size: 13px;
+    font-weight: 500;
+    border-bottom: 1px solid #3e3e42;
+}
+
+.consoleBody {
+    padding: 15px;
+    max-height: 250px;
+    overflow-y: auto;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    color: #d4d4d4;
+}
+
+.consoleBody::-webkit-scrollbar {
+    width: 8px;
+}
+
+.consoleBody::-webkit-scrollbar-track {
+    background: #1e1e1e;
+}
+
+.consoleBody::-webkit-scrollbar-thumb {
+    background: #3e3e42;
+    border-radius: 4px;
+}
+
+.logLine {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.prompt {
+    color: #4ec9b0;
+    margin-right: 8px;
+}
+
+.emptyState {
+    color: #6a737d;
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+}
